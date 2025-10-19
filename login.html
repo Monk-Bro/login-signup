@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevatR - Login</title>
+    <style>
+        /* === Login Section === */
+.login {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0f7fa, #f0f9ff);
+  font-family: 'Poppins', sans-serif;
+  padding: 2em;
+}
+
+/* === Heading === */
+.login h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1.5em;
+  background: linear-gradient(135deg, #06b6d4 0%, #6366f1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+
+/* === Form Box === */
+.login form {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  padding: 2.5em 3em;
+  width: 380px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.login form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* === Form Fields === */
+.form-group {
+  margin-bottom: 1.5em;
+  width: 100%;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4em;
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.8em 1em;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #06b6d4;
+  box-shadow: 0 0 6px rgba(6, 182, 212, 0.3);
+}
+
+/* === Submit Button === */
+.signup-btn {
+  width: 100%;
+  padding: 0.9em;
+  background: linear-gradient(135deg, #22d3ee, #6366f1);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(135deg, #0ea5e9, #4f46e5);
+  transform: translateY(-2px);
+}
+
+/* === Responsiveness === */
+@media (max-width: 480px) {
+  .login form {
+    width: 90%;
+    padding: 2em;
+  }
+
+  .login h1 {
+    font-size: 1.6rem;
+  }
+}
+
+    </style>
+</head>
+<body>
+    <section class="login">
+
+        <h1>Login Form</h1>
+        <form>
+            <div class="form-group">
+                <label for="name">Student Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email ID</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+
+            <button type="submit" class="signup-btn">Login</button>
+        </form>
+    </section>
+</body>
+
+</html>

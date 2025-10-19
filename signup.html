@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up - ElevatR</title>
+    <style>
+        /* Global Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #a3e4f7, #c1f0f6);
+            color: #05445e;
+        }
+
+        /* Wrapper */
+        .signup-wrapper {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+        }
+
+        /* Glassy Sign Up Card */
+        .signup-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .signup-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Headings */
+        .signup-card h1 {
+            font-size: 2.5rem;
+            color: #05445e;
+            margin-bottom: 10px;
+        }
+
+        .signup-card .subtitle {
+            font-size: 1rem;
+            color: #07575b;
+            margin-bottom: 30px;
+        }
+
+        /* Form */
+        .signup-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        .form-group label {
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+            color: #05445e;
+        }
+
+        .form-group input {
+            padding: 12px 15px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            background: rgba(255, 255, 255, 0.25);
+            color: #05445e;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus {
+            border: 1px solid #00bcd4;
+            outline: none;
+            box-shadow: 0 0 10px rgba(0, 188, 212, 0.4);
+            backdrop-filter: blur(15px);
+        }
+
+        /* Button */
+        .signup-btn {
+            padding: 15px 0;
+            border: none;
+            border-radius: 15px;
+            background: linear-gradient(135deg, #00bcd4, #00e5ff);
+            color: #fff;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .signup-btn:hover {
+            background: linear-gradient(135deg, #00e5ff, #00bcd4);
+            transform: scale(1.05);
+        }
+
+        /* Login Text */
+        .login-text {
+            font-size: 0.95rem;
+            color: #07575b;
+            margin-top: 15px;
+        }
+
+        .login-text a {
+            color: #00bcd4;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .login-text a:hover {
+            color: #00e5ff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="signup-wrapper">
+        <div class="signup-card">
+            <h1>Sign Up</h1>
+            <p class="subtitle">Create your ElevatR account and start your career journey 🚀</p>
+            <form action="#" method="POST" class="signup-form">
+                <div class="form-group">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email ID</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required />
+                </div>
+
+                <button type="submit" class="signup-btn">Sign Up</button>
+
+                <p class="login-text">
+                    Already registered? <a href="student-login.html">Login here</a>
+                </p>
+
+            </form>
+
+</body>
+
+</html>
